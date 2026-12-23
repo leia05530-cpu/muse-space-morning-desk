@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "早安气象快递台",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "天气",
+    "汇率",
+    "包裹"
+  ],
+  "summary": "天气汇率一屏看，包裹签收盖晨章",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

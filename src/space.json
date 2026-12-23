@@ -1,0 +1,8 @@
+{
+  "description": "天气汇率翻牌包裹签收盖章晨间台",
+  "entry": "client/dist/index.html",
+  "name": "早安气象快递台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "morning-desk"
+}
